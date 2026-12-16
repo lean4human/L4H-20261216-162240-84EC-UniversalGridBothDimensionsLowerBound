@@ -12,22 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "8f2ecca2cf9650029f4113289bb631e7ddecca96660716f41918c73325110138",
-      "source": {
-        "revision": "965499340ee4a462bc2b14ec232f4ae32abd0b7d",
-        "path": "README.md",
-        "sha256": "af5badf864b4d42f3ef5dd6894a8f89ccb919e80d746b867ee60a13dd879b8c5",
-        "authors": [
-          "Danny Dolev",
-          "Tom Leighton",
-          "Howard Trickey",
-          "Marek Chrobak",
-          "Howard Karloff"
-        ],
-        "locator": "Problem 45, Partial results, grid dimensions",
-        "prior_credit": "Bannister, Cheng, Devanny and Eppstein credit Dolev, Leighton and Trickey for the nested triangle obstruction. TOPP cites the side bounds stated by Chrobak and Karloff."
-      },
       "reading": {
         "en": {
           "statement": "If a $w\\times h$ integer grid is universal for order $n$, then $3w\\ge n$ and $3h\\ge n$.",
@@ -39,7 +23,47 @@
           "title": "通用网格的两个方向都需要线性数量的格点",
           "value": "只延长一个方向，无法使太窄的格点阵变得通用。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At zero the inequalities hold directly. At orders one and two both dimensions must be positive. At order three the triangle needs two values of each coordinate.",
+        "correspondence": {
+          "conclusion": "If a $w\\times h$ integer grid is universal for order $n$, then $3w\\ge n$ and $3h\\ge n$.",
+          "correspondence": "The unbounded face splits the row into two nested chains of total length k, one possibly empty. A chain of length d needs at least 2d integer positions on each axis. The innermost triangle needs two, and each enclosing triangle expands both extrema strictly. Thus one chain uses at least k positions, with at least k plus one for unequal lengths. In a tie with leftovers the first end cap contains the extra interior vertex, giving three positions for its innermost triangle. This yields at least the ceiling of n divided by three in both directions.",
+          "definitions": "Use labels in Fin n. Adjacent pairs are unordered. Closed segments for distinct edges may meet only at images of common labels. The additional vertex test also covers isolated vertices. By Fáry’s theorem planarity of simple graphs is equivalent to admitting such a drawing with unrestricted coordinates.  Membership is exactly the Cartesian product of two initial integer intervals, with cardinalities w and h.",
+          "hypotheses": "A universal set for order $n$ is a finite set in the real plane on which every simple planar graph on $n$ vertices admits an injective straight-line drawing. Edges meet only at common endpoints. No other vertex lies on an edge. The subset and labeling may depend on the graph. The grid has $w$ consecutive columns and $h$ consecutive rows of integer points, starting at zero.",
+          "reviewer": "site-review-Y2I1B_OK4aXLKEU3DhAOlcm3oG_DMDc9SXrFFsa8DBo",
+          "scope": "Write n as 3k plus r with zero to two leftover vertices. For k positive use k disjoint triangles in a row on the sphere. Triangulate each annulus by joining corresponding corners and adding a diagonal in each quadrilateral. Place one leftover vertex in the first end cap if r is positive and join it to its three corners. A second leftover can be isolated. The triangulated core has a unique spherical embedding up to reflection by Whitney’s theorem when it has at least four vertices. The lone triangle is immediate.",
+          "source_statement": "If a $w\\times h$ integer grid is universal for order $n$, then $3w\\ge n$ and $3h\\ge n$."
+        },
+        "dependencies": "Finite graphs, finite sets, cardinalities and closed segments in the real plane. ",
+        "domains": "Natural orders, finite simple graphs with labeled vertices and finite sets in the real Euclidean plane. ",
+        "evidence": {
+          "audit_sha256": "a1b2e074bb80e18dd381c84102f9b252ae042762eadf30b1b99bde9a76f44ebf",
+          "owner_pull_request": 1,
+          "proposal_sha256": "bce531412c35b6c7545bd32734ef6f4598296bc7f9fe69546757fd2472b0de30"
+        },
+        "nonvacuity": "An edgeless graph is planar at every order. A triangle needs three noncollinear points. For a fixed order, take one drawing per labeled planar graph. The finite union of their vertex sets is universal.",
+        "preparer": "site-publication-965499340ee4a462bc2b14ec232f4ae32abd0b7d",
+        "reviewer": "site-review-Y2I1B_OK4aXLKEU3DhAOlcm3oG_DMDc9SXrFFsa8DBo",
+        "source_sha256": "af5badf864b4d42f3ef5dd6894a8f89ccb919e80d746b867ee60a13dd879b8c5",
+        "target_digest": "8f2ecca2cf9650029f4113289bb631e7ddecca96660716f41918c73325110138"
+      },
+      "source": {
+        "authors": [
+          "Danny Dolev",
+          "Tom Leighton",
+          "Howard Trickey",
+          "Marek Chrobak",
+          "Howard Karloff"
+        ],
+        "locator": "Problem 45, Partial results, grid dimensions",
+        "path": "README.md",
+        "prior_credit": "Bannister, Cheng, Devanny and Eppstein credit Dolev, Leighton and Trickey for the nested triangle obstruction. TOPP cites the side bounds stated by Chrobak and Karloff.",
+        "revision": "965499340ee4a462bc2b14ec232f4ae32abd0b7d",
+        "sha256": "af5badf864b4d42f3ef5dd6894a8f89ccb919e80d746b867ee60a13dd879b8c5"
+      },
+      "state": "ready",
+      "target_digest": "8f2ecca2cf9650029f4113289bb631e7ddecca96660716f41918c73325110138"
     }
   }
 }
