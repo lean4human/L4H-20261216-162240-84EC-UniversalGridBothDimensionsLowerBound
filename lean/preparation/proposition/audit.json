@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "零阶为空图，正阶至少有一个顶点，两方向不应被误解为网格坐标跨度。",
+      "clause": "grid",
+      "conclusion": "嵌套三角形限制依赖行列的极值，不仅依赖格点乘积。",
+      "definitions": "点位索引采用从零起连续的有限列和行，较传统坐标跨度可能相差一个计数单位。",
+      "dependencies": "修订后的公开英中来源和登记作者补上 Dolev、Leighton、Trickey。其原稿《Planar embedding of planar graphs》印本第155页定理三及图六明确用嵌套三角形取得面积下界。Bannister 等 arXiv:1308.0403v2 第二页明确给出同一构造在可自由选外面时的逐边下界，并在参考文献十三中标明早期工作。Chrobak 与 Karloff 作者手稿第二页也陈述这两个边界。新稿准确保留两条来源的角色。",
+      "hypotheses": "需有通用性假设，允许每个图自行选择顶点映射及外面。",
+      "nonvacuity": "无边图和直观单边画法给出最小阶可核对的通用集合，嵌套三角形提供大阶障碍。",
+      "quantifiers": "量化阶数和两维的自然数，并对任意满足相应格点阵定义的点集断言结果。",
+      "scope_and_credit": "修订后的公开英中来源和登记作者补上 Dolev、Leighton、Trickey。其原稿《Planar embedding of planar graphs》印本第155页定理三及图六明确用嵌套三角形取得面积下界。Bannister 等 arXiv:1308.0403v2 第二页明确给出同一构造在可自由选外面时的逐边下界，并在参考文献十三中标明早期工作。Chrobak 与 Karloff 作者手稿第二页也陈述这两个边界。新稿准确保留两条来源的角色。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零阶为空图，正阶至少有一个顶点，两方向不应被误解为网格坐标跨度。",
+      "clause": "both",
+      "conclusion": "零阶的两式自动成立，正阶存在无边图，标号单射排除空格点阵。",
+      "definitions": "外三角形的每个坐标极值夹住内三角形的坐标，严格嵌套使界逐层增长。",
+      "dependencies": "修订后的公开英中来源和登记作者补上 Dolev、Leighton、Trickey。其原稿《Planar embedding of planar graphs》印本第155页定理三及图六明确用嵌套三角形取得面积下界。Bannister 等 arXiv:1308.0403v2 第二页明确给出同一构造在可自由选外面时的逐边下界，并在参考文献十三中标明早期工作。Chrobak 与 Karloff 作者手稿第二页也陈述这两个边界。新稿准确保留两条来源的角色。",
+      "hypotheses": "固定的是图的阶数，对自由选定的外面使用文献的较弱逐边界。",
+      "nonvacuity": "无边图和直观单边画法给出最小阶可核对的通用集合，嵌套三角形提供大阶障碍。",
+      "quantifiers": "结论同时给出列和行的界，每一个方向都必须达到阶数的三分之一。",
+      "scope_and_credit": "修订后的公开英中来源和登记作者补上 Dolev、Leighton、Trickey。其原稿《Planar embedding of planar graphs》印本第155页定理三及图六明确用嵌套三角形取得面积下界。Bannister 等 arXiv:1308.0403v2 第二页明确给出同一构造在可自由选外面时的逐边下界，并在参考文献十三中标明早期工作。Chrobak 与 Karloff 作者手稿第二页也陈述这两个边界。新稿准确保留两条来源的角色。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "bce531412c35b6c7545bd32734ef6f4598296bc7f9fe69546757fd2472b0de30",
+  "repository": "lean4human/L4H-20261216-162240-84EC-UniversalGridBothDimensionsLowerBound",
+  "reviewer_operation": "site-review-Y2I1B_OK4aXLKEU3DhAOlcm3oG_DMDc9SXrFFsa8DBo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "修订后的公开英中来源和登记作者补上 Dolev、Leighton、Trickey。其原稿《Planar embedding of planar graphs》印本第155页定理三及图六明确用嵌套三角形取得面积下界。Bannister 等 arXiv:1308.0403v2 第二页明确给出同一构造在可自由选外面时的逐边下界，并在参考文献十三中标明早期工作。Chrobak 与 Karloff 作者手稿第二页也陈述这两个边界。新稿准确保留两条来源的角色。 也检查了字节摘要、双语叙述和 Lean 目标类型。",
+  "source_digest": "af5badf864b4d42f3ef5dd6894a8f89ccb919e80d746b867ee60a13dd879b8c5",
+  "target_id": "proposition"
+}
