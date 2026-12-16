@@ -9,5 +9,37 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-162240-84EC-UniversalGridBothDimensionsLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "8f2ecca2cf9650029f4113289bb631e7ddecca96660716f41918c73325110138",
+      "source": {
+        "revision": "965499340ee4a462bc2b14ec232f4ae32abd0b7d",
+        "path": "README.md",
+        "sha256": "af5badf864b4d42f3ef5dd6894a8f89ccb919e80d746b867ee60a13dd879b8c5",
+        "authors": [
+          "Danny Dolev",
+          "Tom Leighton",
+          "Howard Trickey",
+          "Marek Chrobak",
+          "Howard Karloff"
+        ],
+        "locator": "Problem 45, Partial results, grid dimensions",
+        "prior_credit": "Bannister, Cheng, Devanny and Eppstein credit Dolev, Leighton and Trickey for the nested triangle obstruction. TOPP cites the side bounds stated by Chrobak and Karloff."
+      },
+      "reading": {
+        "en": {
+          "statement": "If a $w\\times h$ integer grid is universal for order $n$, then $3w\\ge n$ and $3h\\ge n$.",
+          "title": "Both dimensions of a universal grid must grow linearly",
+          "value": "A narrow strip cannot be made universal just by lengthening it."
+        },
+        "zh": {
+          "statement": "若一个 $w\\times h$ 的整数格点阵对 $n$ 阶通用，则 $3w\\ge n$ 且 $3h\\ge n$。",
+          "title": "通用网格的两个方向都需要线性数量的格点",
+          "value": "只延长一个方向，无法使太窄的格点阵变得通用。"
+        }
+      }
+    }
+  }
 }
